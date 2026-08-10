@@ -1,0 +1,11 @@
+7
+I a int variable
+I b int variable
+L a
+D a
+S
+I x float variable
+L x
+E
+P A
+Q
